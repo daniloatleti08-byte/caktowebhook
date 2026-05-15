@@ -6,8 +6,8 @@ const app = express();
 app.use(bodyParser.json());
 
 // Usando variáveis de ambiente do Easypanel
-const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseServiceKey = process.env.SUPABASE_SERVICE_KEY;
+const supabaseUrl = process.env.https://pjroljmocwcehtachvri.supabase.co;
+const supabaseServiceKey = process.env.sb_publishable_NisQIoSLMdcGHjawwm56WA_jKWTTMQP;
 const supabase = createClient(supabaseUrl, supabaseServiceKey);
 
 app.post('/webhook/cakto', async (req, res) => {
