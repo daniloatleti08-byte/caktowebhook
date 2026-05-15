@@ -1,0 +1,13 @@
+{
+  "name": "restaura-webhook",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.2",
+    "@supabase/supabase-js": "^2.43.0",
+    "body-parser": "^1.20.2"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
